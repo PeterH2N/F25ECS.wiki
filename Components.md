@@ -1,5 +1,3 @@
-## Component
-
 A component is a simple class, which should extend the base `Component` class. Each component may only contain mutable data. No methods to obscure the data. All handling of this data should be done in the `System` classes
 
 All components are contained within the `dk.sdu.petni23.common.components` package, in the `Common` module
